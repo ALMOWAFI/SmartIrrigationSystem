@@ -1,0 +1,24 @@
+# Arduino / PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / credentials
+credentials.h
+secrets.h
+wifi_config.h
